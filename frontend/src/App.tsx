@@ -4,6 +4,7 @@ import { Pagination } from './components/molecules/Pagination'
 import { Carousel } from './components/organisms/Carousel'
 import { Footer } from './components/organisms/Footer'
 import { Header } from './components/organisms/Header'
+import { CategorySection } from './features/categories/components/CategorySection'
 import { ProductContainer } from './features/products/components/ProductContainer'
 import { getProducts } from './features/products/services/products.service'
 import type { ProductsResponse } from './features/products/types'
@@ -81,6 +82,8 @@ function App() {
           isLoading={isLoading}
           onPageChange={changePage}
         />
+
+        <CategorySection />
       </main>
       <Footer />
     </div>
